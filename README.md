@@ -1,7 +1,7 @@
 # Curso_SQL_para_analise_de_dados
 Básico ao Avançado.
 
-# Exercícios Módulo 5:
+# MODULO 5:
 
 **1º** Utilize o dataset público thelook_ecommerce, que está presente no projeto
 bigquery-public-data para trazer o identificador único dos usuários, o primeiro
